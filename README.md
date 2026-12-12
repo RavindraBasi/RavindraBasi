@@ -1,5 +1,5 @@
 
-<h1 align="center">Hey 👋, I'm Ravindra Reddy Basi</h1>
+<h1 align="center">Hello 👋, I'm Ravindra Basi</h1>
 
 <h3 align="center">AI & ML Student | Aspiring AI Engineer | Software Developer</h3>
 
